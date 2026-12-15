@@ -1,0 +1,11 @@
+{
+  "name": "block-puzzle-torture",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tactile dark arcade landing page and guide hub for Block Puzzle Torture.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -e \"require('fs').mkdirSync('dist',{recursive:true}); for (const f of ['index.html','styles.css','script.js','manus-routes.json']) require('fs').copyFileSync(f, 'dist/'+f)\""
+  }
+}

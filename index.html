@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111212" />
+  <meta name="description" content="Block Puzzle Torture: fill the tray, betray the leftovers." />
+  <title>Block Puzzle Torture — Fill the tray. Betray the leftovers.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Block Puzzle Torture home"><span class="brand-mark"><i></i></span><span>BLOCK<br>PUZZLE<br><b>TORTURE</b></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#how">How it works</a><a href="#levels">Levels</a><a href="#strategy">Strategy</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="https://blockpuzzletorture.io" target="_blank" rel="noreferrer">Play the original <span>↗</span></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false">Menu <span>+</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> An unreasonably tactile browser puzzle</p>
+        <h1>FILL THE TRAY.<br><em>BETRAY</em> THE<br>LEFTOVERS.</h1>
+        <p class="hero-intro">The blocks have faces. The tray has limits. Every level gives you more living pieces than it can hold.</p>
+        <div class="hero-actions"><a class="button button-lime" href="https://blockpuzzletorture.io" target="_blank" rel="noreferrer">Play the original <span>↗</span></a><a class="text-link" href="#how">See how it works <span>↓</span></a></div>
+        <p class="hero-note"><span>FREE TO PLAY</span> · NO DOWNLOAD · DESKTOP + MOBILE</p>
+      </div>
+      <div class="hero-stage" aria-label="Illustration of a wooden puzzle tray with living blocks, scissors and a bin">
+        <div class="stage-label label-top">LIVE PIECES <span>●</span></div>
+        <div class="wood-tray"><div class="tray-grid" id="hero-grid"></div><div class="tray-stamp">4 × 4<br><small>TRAY 001</small></div></div>
+        <div class="living-piece piece-blue"><span>•ᴗ•</span></div><div class="living-piece piece-coral"><span>ಠ_ಠ</span></div><div class="living-piece piece-yellow"><span>•‿•</span></div><div class="living-piece piece-green"><span>o_o</span></div>
+        <div class="scissors" aria-hidden="true"><div class="scissor-ring ring-a"></div><div class="scissor-ring ring-b"></div><div class="scissor-blade blade-a"></div><div class="scissor-blade blade-b"></div></div>
+        <div class="bin"><div class="bin-lid"></div><div class="bin-body"><span>BIN<br>THEM</span></div></div>
+        <div class="stage-label label-bottom">UNUSED / UNLOVED <span>↘</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Game facts"><div>THE BLOCKS ARE ALIVE</div><div>ROTATION IS A LIE</div><div>SCISSORS ARE FOREVER</div><div>THE BLOCKS ARE ALIVE</div></section>
+
+    <section class="section-pad intro-section" id="how"><div class="section-kicker">01 / THE LOOP</div><div class="section-heading"><h2>COZY PUZZLE.<br><span>UNCOZY CHOICES.</span></h2><p>Block Puzzle Torture looks like a warm wooden tabletop game until you notice the eyes. Pack a perfect tray, then decide which conscious leftovers deserve the bin.</p></div><div class="steps"><article><span class="step-number">01</span><h3>PLACE</h3><p>Drag or tap a living block onto the tray. Every piece arrives in one stubborn orientation.</p><div class="step-icon icon-hand">✣</div></article><article><span class="step-number">02</span><h3>FILL</h3><p>Cover every cell. No holes, no rotations, no “I’ll fix it later” energy.</p><div class="mini-grid">{...}</div></article><article><span class="step-number">03</span><h3>CUT</h3><p>From level 2, slice a block across its seam when the final gap demands a sacrifice.</p><div class="step-icon icon-cut">✂</div></article><article><span class="step-number">04</span><h3>BIN</h3><p>Once the tray is full, send every spare piece into the silver bin. They know what they did.</p><div class="step-icon icon-bin">▥</div></article></div></section>
+
+    <section class="demo-section section-pad" id="demo"><div class="section-kicker">02 / HANDS ON</div><div class="demo-layout"><div><h2>TRY THE<br><span>TABLE.</span></h2><p class="muted">A tiny toy version of the decision: place the pieces, fill the tray, clear the evidence.</p><div class="demo-status"><span class="status-light"></span><span id="demo-message">2 pieces waiting for a home.</span></div></div><div class="demo-console"><div class="console-top"><span>DEMO TABLE / 001</span><span id="fill-count">00 / 16 CELLS</span></div><div class="play-board" id="play-board" aria-label="Interactive demo board"></div><div class="piece-rack" id="piece-rack"><button class="demo-piece demo-piece-a" data-cells="4" aria-label="Place blue piece">●</button><button class="demo-piece demo-piece-b" data-cells="3" aria-label="Place coral piece">●</button><button class="demo-piece demo-piece-c" data-cells="2" aria-label="Place yellow piece">●</button><button class="bin-button" id="bin-button" aria-label="Send leftovers to bin">BIN <span>↘</span></button></div><div class="console-bottom"><span>CLICK A PIECE TO PLACE</span><button id="reset-demo">RESET BOARD</button></div></div></div></section>
+
+    <section class="levels section-pad" id="levels"><div class="section-kicker">03 / THE CLIMB</div><div class="section-heading"><h2>MORE SPACE.<br><span>LESS MERCY.</span></h2><p>The tray grows. The leftovers multiply. The rules stay deliciously simple.</p></div><div class="level-track"><div class="track-line"></div><article class="level-card active"><span class="level-tag">START HERE</span><strong>01—06</strong><h3>4 × 4</h3><p>16 cells · 0 cuts</p><div class="level-meter"><i style="width:28%"></i></div></article><article class="level-card"><strong>07—12</strong><h3>5 × 5</h3><p>25 cells · 1 cut</p><div class="level-meter"><i style="width:48%"></i></div></article><article class="level-card"><strong>13—15</strong><h3>6 × 6</h3><p>36 cells · 2 cuts</p><div class="level-meter"><i style="width:72%"></i></div></article><article class="level-card"><strong>16—18</strong><h3>7 × 7</h3><p>49 cells · 4 extras</p><div class="level-meter"><i style="width:90%"></i></div></article><article class="level-card endless"><span class="level-tag">NO EXIT</span><strong>19+</strong><h3>∞ MODE</h3><p>Weighted chaos pool</p><div class="level-meter"><i style="width:100%"></i></div></article></div></section>
+
+    <section class="strategy section-pad" id="strategy"><div class="strategy-art"><div class="strategy-card"><span>FIELD NOTE / 02</span><h3>Save the<br>awkward one.</h3><div class="mini-scissors">✂</div><p>Use the cut only when the last gap has nowhere else to go.</p></div></div><div class="strategy-copy"><div class="section-kicker">04 / THE ETHICS</div><h2>THE BIN IS<br><span>A STRATEGY.</span></h2><p>Anchor the weird shapes first. Keep a clean edge open. Save your one irreversible cut for the piece that almost fits—and remember: a cut block cannot be cut again.</p><div class="rule-list"><div><b>01</b><span>Anchor awkward shapes before filling easy corners.</span></div><div><b>02</b><span>Make your cut late. Restart is kinder than Undo.</span></div><div><b>03</b><span>Bin only after the tray is completely full.</span></div></div><a class="arrow-link" href="https://blockpuzzletorture.io/solutions" target="_blank" rel="noreferrer">Read the solution guide <span>↗</span></a></div></section>
+
+    <section class="guides section-pad"><div class="section-kicker">05 / FURTHER READING</div><div class="guide-grid"><a class="guide-card" href="https://blockpuzzletorture.io/levels" target="_blank" rel="noreferrer"><span>GUIDE 001</span><h3>Level Lookup</h3><p>See the tray sizes, cut counts and endless odds.</p><strong>OPEN GUIDE ↗</strong></a><a class="guide-card coral-card" href="https://blockpuzzletorture.io/cut" target="_blank" rel="noreferrer"><span>GUIDE 002</span><h3>Cut Patterns</h3><p>Three classic seams worth the scissors.</p><strong>OPEN GUIDE ↗</strong></a><a class="guide-card blue-card" href="https://blockpuzzletorture.io/solutions" target="_blank" rel="noreferrer"><span>GUIDE 003</span><h3>Solutions</h3><p>Picky-first packing for stubborn boards.</p><strong>OPEN GUIDE ↗</strong></a></div></section>
+
+    <section class="faq section-pad" id="faq"><div class="section-kicker">06 / SMALL QUESTIONS</div><div class="faq-layout"><h2>YOU ASKED.<br><span>WE BINNED.</span></h2><div class="faq-list"><details open><summary>Is it free to play?</summary><p>Yes. The original browser game is free, with no download and no account required.</p></details><details><summary>Does it work on mobile?</summary><p>Yes. Touch drag-and-drop and tap-to-place controls work on iOS and Android browsers.</p></details><details><summary>Does it save my progress?</summary><p>Your current level, cleared tower and settings save locally in the same browser via localStorage.</p></details><details><summary>Who made the original?</summary><p>The game was created by independent Korean developer Hyeomgyu, under the original title <em>Block Puzzle</em>.</p></details><details><summary>What if the game shows a blank screen?</summary><p>Enable hardware acceleration, pause strict script blockers, or use Retry in the original game's loading overlay.</p></details></div></div></section>
+  </main>
+
+  <footer class="site-footer section-pad"><div class="footer-top"><a class="brand" href="#top"><span class="brand-mark"><i></i></span><span>BLOCK<br>PUZZLE<br><b>TORTURE</b></span></a><p>Darkly funny packing problems<br>for people who like tiny dilemmas.</p><a class="footer-cta" href="https://blockpuzzletorture.io" target="_blank" rel="noreferrer">Visit official site <span>↗</span></a></div><div class="footer-bottom"><span>© <span id="year"></span> BLOCK PUZZLE TORTURE FAN PROJECT</span><span>MADE FOR THE LEFTOVERS</span><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <script src="/script.js"></script>
+</body>
+</html>
